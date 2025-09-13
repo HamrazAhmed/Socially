@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Socially">
         <activity
+            android:name=".searching"
+            android:exported="false" />
+        <activity
             android:name=".searchpage"
             android:exported="false" />
         <activity
