@@ -7,11 +7,11 @@
     android:layout_height="match_parent"
     android:background="@color/white"
     android:orientation="vertical"
-    tools:context=".LoginActivity">
+    tools:context=".activity_login">
     <RelativeLayout
         android:id="@+id/header_layout"
         android:layout_width="match_parent"
-        android:layout_height="190"
+        android:layout_height="190dp"
         android:layout_marginTop="80dp">
 
         <ImageView
