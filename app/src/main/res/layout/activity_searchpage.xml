@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <ImageView
+        android:id="@+id/iv_top_image"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:src="@drawable/statusbar"
+        android:scaleType="centerCrop"
+        android:background="@drawable/rounded_corner"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/search_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+        android:background="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/iv_top_image">
+
+        <ImageView
+            android:id="@+id/iv_search_icon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/search_e"
+            app:tint="#9c585b"
+            android:layout_marginEnd="8dp" />
+
+        <TextView
+            android:id="@+id/tv_search_hint"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Search"
+            android:textSize="16sp"
+            android:textColor="#8E8E8E"
+            android:background="@android:color/transparent" />
+
+        <ImageView
+            android:id="@+id/iv_camera_search"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/instagram"
+            app:tint="#8E8E8E" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/category_tabs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toBottomOf="@id/search_layout">
+
+        <TextView
+            android:id="@+id/tab_shop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🛍️ Shop"
+            android:textSize="14sp"
+            android:textColor="#8E6D5B"
+            android:background="@drawable/tab_background"
+            android:padding="8dp"
+            android:layout_marginEnd="8dp" />
+
+        <TextView
+            android:id="@+id/tab_style"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Style"
+            android:textSize="14sp"
+            android:textColor="#8E6D5B"
+            android:padding="8dp"
+            android:layout_marginEnd="8dp" />
+
+        <TextView
+            android:id="@+id/tab_sports"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sports"
+            android:textSize="14sp"
+            android:textColor="#8E6D5B"
+            android:padding="8dp"
+            android:layout_marginEnd="8dp" />
+
+        <TextView
+            android:id="@+id/tab_auto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Auto"
+            android:textSize="14sp"
+            android:textColor="#8E6D5B"
+            android:padding="8dp"
+            android:layout_marginEnd="8dp" />
+
+        <TextView
+            android:id="@+id/tab_music"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Music"
+            android:textSize="14sp"
+            android:textColor="#8E6D5B"
+            android:padding="8dp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        app:layout_constraintTop_toBottomOf="@id/category_tabs"
+        app:layout_constraintBottom_toTopOf="@id/bottom_navigation">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="4dp">
+
+            <ImageView
+                android:id="@+id/img_eggs"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:src="@drawable/se"
+                android:scaleType="centerCrop"
+                android:background="@drawable/rounded_corner"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/img_portrait"
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:src="@drawable/se"
+                android:scaleType="centerCrop"
+                android:background="@drawable/rounded_corner"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/img_road"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:src="@drawable/se"
+                android:scaleType="centerCrop"
+                android:background="@drawable/rounded_corner"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/img_book"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/se"
+                android:scaleType="centerCrop"
+                android:background="@drawable/rounded_corner"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/img_architecture"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:src="@drawable/se"
+                android:scaleType="centerCrop"
+                android:background="@drawable/rounded_corner" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="4dp">
+
+            <ImageView
+                android:id="@+id/img_concert"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/se"
+                android:scaleType="centerCrop"
+                android:background="@drawable/rounded_corner"
+                android:layout_marginBottom="8dp" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:layout_marginBottom="8dp">
+
+                <ImageView
+                    android:id="@+id/img_camping"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/se"
+                    android:scaleType="centerCrop"
+                    android:background="@drawable/rounded_corner" />
+
+                <ImageView
+                    android:id="@+id/iv_save_camping"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/se"
+                    app:tint="@android:color/white"
+                    android:layout_gravity="top|end"
+                    android:layout_margin="8dp" />
+
+            </FrameLayout>
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:layout_marginBottom="8dp">
+
+                <ImageView
+                    android:id="@+id/img_wheat"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/se"
+                    android:scaleType="centerCrop"
+                    android:background="@drawable/rounded_corner" />
+
+                <ImageView
+                    android:id="@+id/iv_save_wheat"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/se"
+                    app:tint="@android:color/white"
+                    android:layout_gravity="top|end"
+                    android:layout_margin="8dp" />
+
+            </FrameLayout>
+
+            <ImageView
+                android:id="@+id/img_desert"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:src="@drawable/se"
+                android:scaleType="centerCrop"
+                android:background="@drawable/rounded_corner"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/img_woman"
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:src="@drawable/se"
+                android:scaleType="centerCrop"
+                android:background="@drawable/rounded_corner"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/img_tech"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:src="@drawable/se"
+                android:scaleType="centerCrop"
+                android:background="@drawable/rounded_corner" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:background="@android:color/white"
+        android:elevation="8dp"
+        android:gravity="center_vertical"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <ImageView
+            android:id="@+id/iv_home"
+            android:layout_width="0dp"
+            android:layout_height="24dp"
+            android:layout_weight="1"
+            android:src="@drawable/home_e"
+            android:layout_gravity="center"
+            app:tint="#8E6D5B"
+            android:contentDescription="Home" />
+
+        <ImageView
+            android:id="@+id/iv_search_nav"
+            android:layout_width="0dp"
+            android:layout_height="24dp"
+            android:layout_weight="1"
+            android:src="@drawable/search_f"
+            android:layout_gravity="center"
+            app:tint="#8E6D5B"
+            android:contentDescription="Search" />
+
+        <ImageView
+            android:id="@+id/iv_add"
+            android:layout_width="0dp"
+            android:layout_height="24dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_createpost"
+            android:layout_gravity="center"
+            app:tint="#8E6D5B"
+            android:contentDescription="Add" />
+
+        <ImageView
+            android:id="@+id/iv_favorites"
+            android:layout_width="0dp"
+            android:layout_height="24dp"
+            android:layout_weight="1"
+            android:src="@drawable/like"
+            android:layout_gravity="center"
+            app:tint="#8E6D5B"
+            android:contentDescription="Favorites" />
+
+        <ImageView
+            android:id="@+id/iv_profile"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginHorizontal="20dp"
+            android:src="@drawable/placeholder_profile"
+            android:scaleType="centerCrop"
+            android:background="@drawable/ic_profile"
+            android:contentDescription="Profile" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
