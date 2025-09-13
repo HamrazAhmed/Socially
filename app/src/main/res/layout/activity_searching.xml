@@ -41,7 +41,7 @@
             android:textSize="16sp"
             android:textColor="#666666"
             android:background="#E8E8E8"
-          />
+            android:padding="0" />
 
         <TextView
             android:layout_width="wrap_content"
