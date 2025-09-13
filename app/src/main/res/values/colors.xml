@@ -6,4 +6,9 @@
     <color name="white">#FFFFFFFF</color>
     <color name="text_hint">#888888</color>
     <color name="text_dark">#333333</color>
+        <color name="icon_tint">#9c585b</color>
+        <color name="icon_inactive">#757575</color>
+        <color name="icon_active">#000000</color>
+        <color name="primary_blue">#1877F2</color>
+        <color name="like_red">#ED4956</color>
 </resources>

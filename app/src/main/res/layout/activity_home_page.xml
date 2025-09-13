@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:id="@+id/header_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/iv_camera"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            app:tint="@color/icon_tint"
+            android:src="@drawable/camera"
+            android:contentDescription="Camera" />
+
+        <ImageView
+            android:id="@+id/iv_socially"
+            android:layout_width="310dp"
+            android:layout_height="24dp"
+            android:src="@drawable/socially_logo"
+            android:layout_marginEnd="12dp"
+            android:contentDescription="Calendar" />
+
+        <ImageView
+            android:id="@+id/iv_calendar"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/bluetick"
+            app:tint="#9c585b"
+            android:layout_marginEnd="12dp"
+            android:contentDescription="Calendar" />
+
+        <ImageView
+            android:id="@+id/iv_direct_message"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/share2"
+            app:tint="#9c585b"
+            android:contentDescription="Direct Message" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_stories"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toBottomOf="@id/header_layout">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="4dp"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iv_story_your"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/profilepic"
+                android:scaleType="centerCrop"
+                android:background="@drawable/circled_background" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your Story"
+                android:textSize="12sp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="4dp"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iv_story_2"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/profilepic"
+                android:scaleType="centerCrop"
+                android:background="@drawable/circled_background" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="karennne"
+                android:textSize="12sp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="4dp"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iv_story_3"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/profilepic"
+                android:scaleType="centerCrop"
+                android:background="@drawable/circled_background" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="zackjohn"
+                android:textSize="12sp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="4dp"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iv_story_4"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/profilepic"
+                android:scaleType="centerCrop"
+                android:background="@drawable/circled_background" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="kieron_d"
+                android:textSize="12sp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="4dp"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iv_story_5"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/profilepic"
+                android:scaleType="centerCrop"
+                android:background="@drawable/circled_background" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="craig"
+                android:textSize="12sp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/ll_stories"
+        app:layout_constraintBottom_toTopOf="@id/bottom_navigation">
+
+        <!-- Post Header -->
+        <LinearLayout
+            android:id="@+id/post_header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/iv_story_profile"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/profilepic"
+                android:scaleType="centerCrop"
+                android:background="@drawable/circled_background" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="12dp">
+
+                <TextView
+                    android:id="@+id/tv_username"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="joshua_j"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/black" />
+
+                <TextView
+                    android:id="@+id/tv_location"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tokyo, Japan"
+                    android:textSize="12sp"
+                    android:textColor="@android:color/darker_gray" />
+
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/iv_more_options"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/dots"
+                android:contentDescription="More options" />
+
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/iv_post_image"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:src="@drawable/img"
+            android:scaleType="centerCrop"
+            android:background="@android:color/black" />
+        <LinearLayout
+            android:id="@+id/post_actions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/iv_like"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/like"
+                android:contentDescription="Like" />
+
+            <ImageView
+                android:id="@+id/iv_comment"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/comment"
+                android:layout_marginStart="16dp"
+                android:contentDescription="Comment" />
+
+            <ImageView
+                android:id="@+id/iv_share"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/share2"
+                android:layout_marginStart="16dp"
+                android:contentDescription="Share" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/iv_bookmark"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/save_e"
+
+                android:contentDescription="Bookmark" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_likes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:text="Liked by craig_love and 44,686 others"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black" />
+
+        <TextView
+            android:id="@+id/tv_caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            android:text="joshua_j The game in Japan was amazing and I want to share some photos"
+            android:textSize="14sp"
+            android:textColor="@android:color/black" />
+
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:background="@android:color/white"
+        android:elevation="8dp"
+        android:gravity="center_vertical"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <ImageView
+            android:id="@+id/iv_home"
+            android:layout_width="0dp"
+            android:layout_height="24dp"
+            android:layout_weight="1"
+            android:src="@drawable/home_f"
+            app:tint="@color/icon_tint"
+            android:layout_gravity="center"
+            android:contentDescription="Home" />
+
+        <ImageView
+            android:id="@+id/iv_search"
+            android:layout_width="0dp"
+            android:layout_height="24dp"
+            android:layout_weight="1"
+            android:src="@drawable/search_e"
+            app:tint="@color/icon_tint"
+            android:layout_gravity="center"
+            android:contentDescription="Search" />
+
+        <ImageView
+            android:id="@+id/iv_add_post"
+            android:layout_width="0dp"
+            android:layout_height="24dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_createpost"
+            app:tint="@color/icon_tint"
+            android:layout_gravity="center"
+            android:contentDescription="Add Post" />
+
+        <ImageView
+            android:id="@+id/iv_activity"
+            android:layout_width="0dp"
+            android:layout_height="24dp"
+            android:layout_weight="1"
+            android:src="@drawable/like"
+            app:tint="@color/icon_tint"
+            android:layout_gravity="center"
+            android:contentDescription="Activity" />
+
+        <ImageView
+            android:id="@+id/iv_profile_nav"
+            android:layout_width="0dp"
+            android:layout_height="24dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_profile"
+            android:layout_gravity="center"
+            android:contentDescription="Profile" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
