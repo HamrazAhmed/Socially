@@ -6,9 +6,15 @@
     <color name="white">#FFFFFFFF</color>
     <color name="text_hint">#888888</color>
     <color name="text_dark">#333333</color>
-        <color name="icon_tint">#9c585b</color>
-        <color name="icon_inactive">#757575</color>
-        <color name="icon_active">#000000</color>
-        <color name="primary_blue">#1877F2</color>
-        <color name="like_red">#ED4956</color>
+    <color name="icon_tint">#9c585b</color>
+    <color name="icon_inactive">#757575</color>
+    <color name="icon_active">#000000</color>
+    <color name="primary_blue">#1877F2</color>
+    <color name="like_red">#ED4956</color>
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <selector xmlns:android="http://schemas.android.com/apk/res/android">
+        <item android:state_checked="true" android:color="#262626" />
+        <item android:state_checked="false" android:color="#999999"/>
+    </selector>
 </resources>
