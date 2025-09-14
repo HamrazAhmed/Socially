@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/linear_layout_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="30dp"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Header -->
+    <LinearLayout
+        android:id="@+id/linear_layout_header"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp">
+
+        <Button
+            android:id="@+id/btn_cancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cancel"
+            android:background="?android:attr/selectableItemBackground"
+            android:padding="8dp"
+            android:textColor="#9c585b"
+            android:textSize="13dp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/linear_layout_recents"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:background="?android:attr/selectableItemBackground"
+            android:paddingVertical="8dp">
+
+            <TextView
+                android:id="@+id/tv_recents"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Recents"
+                android:textColor="#9c585b"
+                android:textSize="18dp"
+                android:textStyle="bold"/>
+
+            <ImageView
+                android:id="@+id/iv_dropdown_arrow"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="4dp"
+                android:src="@drawable/down_arrow"
+                app:tint="#9c585b"
+                android:textColor="#9c585b"
+                android:textSize="15dp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_next"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Next"
+            android:background="?android:attr/selectableItemBackground"
+            android:padding="8dp"
+            android:textColor="#9c585b"
+            android:textSize="15dp"
+            android:textStyle="bold"
+        />
+
+    </LinearLayout>
+
+    <!-- Main Photo Preview -->
+    <FrameLayout
+        android:id="@+id/frame_layout_main_photo"
+        android:layout_width="match_parent"
+        android:layout_height="560dp"
+        android:layout_weight="1">
+
+        <ImageView
+            android:id="@+id/iv_main_photo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img" />
+
+        <!-- Bottom overlay controls -->
+        <LinearLayout
+            android:id="@+id/linear_layout_photo_controls"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:background="@drawable/gradient_overlay_bottom"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="16dp">
+
+            <ImageButton
+                android:id="@+id/iv_gallery_icon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/ic_gallary"
+                />
+
+            <ImageButton
+                android:id="@+id/iv_aspect_ratio"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/ic_aspect_ratio" />
+
+            <View
+                android:id="@+id/view_spacer"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <Button
+                android:id="@+id/tv_select_multiple"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rounded_background_white_stroke"
+                android:drawableEnd="@drawable/ic_multiple_select"
+                android:drawablePadding="8dp"
+                android:gravity="center"
+                android:backgroundTint="@color/white"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:text="SELECT MULTIPLE"
+                android:textColor="#000000"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <!-- Photo Grid -->
+    <ScrollView
+        android:id="@+id/scroll_view_photos"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="#F8F8F8">
+
+        <GridLayout
+            android:id="@+id/grid_layout_photos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="4"
+            android:padding="2dp">
+
+            <!-- Row 1 -->
+            <ImageView
+                android:id="@+id/iv_photo_1"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="1dp"
+                android:background="#E6F3FF"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img" />
+
+            <ImageView
+                android:id="@+id/iv_photo_2"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="1dp"
+                android:background="#F0F8E6"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img" />
+
+            <ImageView
+                android:id="@+id/iv_photo_3"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="1dp"
+                android:background="#E6F5F0"
+                android:scaleType="centerCrop"
+                android:src="@drawable/profilepic" />
+
+            <ImageView
+                android:id="@+id/iv_photo_4"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="1dp"
+                android:background="#F5F5F5"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img" />
+
+            <!-- Row 2 -->
+            <ImageView
+                android:id="@+id/iv_photo_5"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="1dp"
+                android:background="#FFE6E6"
+                android:scaleType="centerCrop"
+                android:src="@drawable/profilepic" />
+
+            <ImageView
+                android:id="@+id/iv_photo_6"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="1dp"
+                android:background="#E6E6FF"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img" />
+
+            <ImageView
+                android:id="@+id/iv_photo_7"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="1dp"
+                android:background="#F0E6FF"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img" />
+
+            <ImageView
+                android:id="@+id/iv_photo_8"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="1dp"
+                android:background="#E6FFE6"
+                android:scaleType="centerCrop"
+                android:src="@drawable/profilepic" />
+        </GridLayout>
+
+    </ScrollView>
+
+    <!-- Bottom Tab Bar -->
+    <LinearLayout
+        android:id="@+id/linear_layout_bottom_tabs"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:background="#FFFFFF"
+        android:elevation="4dp">
+
+        <LinearLayout
+            android:id="@+id/linear_layout_library_tab"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <TextView
+                android:id="@+id/tv_library"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Library"
+                android:textColor="#9c585b"
+                android:textSize="15dp"
+                android:textStyle="bold" />
+
+            <View
+                android:id="@+id/view_library_indicator"
+                android:layout_width="50dp"
+                android:layout_height="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#262626" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/linear_layout_photo_tab"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <TextView
+                android:id="@+id/tv_photo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Photo"
+                android:textColor="#9c585b"
+                android:textSize="15dp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/linear_layout_video_tab"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <TextView
+                android:id="@+id/tv_video"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Video"
+                android:textColor="#9c585b"
+                android:textSize="15dp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

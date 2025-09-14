@@ -32,7 +32,6 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center_horizontal"
-            android:fontFamily="@font/poppins"
             android:text="Socially"
             android:textColor="@android:color/white"
             android:textSize="40sp" />
@@ -43,7 +42,7 @@
             android:layout_height="100dp"
             android:layout_gravity="center_horizontal"
             android:layout_marginTop="16dp"
-            android:src="@drawable/camera"
+            android:src="@drawable/camera21"
             android:background="@drawable/circled_background"
             android:padding="24dp" />
         <TextView

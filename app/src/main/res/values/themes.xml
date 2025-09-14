@@ -12,7 +12,7 @@
     <style name="Theme.Socially" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="colorPrimary">@color/app_red</item>
         <item name="colorPrimaryVariant">@color/app_red_dark</item>
-        <item name="android:fontFamily">@font/poppins</item>
+<!--        <item name="android:fontFamily">@font/poppins</item>-->
 
     </style>
 

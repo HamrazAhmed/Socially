@@ -11,8 +11,4 @@
     <color name="icon_active">#000000</color>
     <color name="primary_blue">#1877F2</color>
     <color name="like_red">#ED4956</color>
-    <selector xmlns:android="http://schemas.android.com/apk/res/android">
-        <item android:state_checked="true" android:color="#262626" />
-        <item android:state_checked="false" android:color="#999999"/>
-    </selector>
 </resources>

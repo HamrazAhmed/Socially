@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Main rectangle frame -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M4,6 L20,6 L20,18 L4,18 Z" />
+
+    <!-- Corner resize handles - top left -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M4,6 L7,6 L7,7 L5,7 L5,9 L4,9 Z" />
+
+    <!-- Corner resize handles - top right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,6 L17,6 L17,7 L19,7 L19,9 L20,9 Z" />
+
+    <!-- Corner resize handles - bottom left -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M4,18 L7,18 L7,17 L5,17 L5,15 L4,15 Z" />
+
+    <!-- Corner resize handles - bottom right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,18 L17,18 L17,17 L19,17 L19,15 L20,15 Z" />
+
+</vector>

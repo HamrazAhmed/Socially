@@ -1,7 +1,7 @@
 package com.socially
 
 // These are the corrected, full "addresses" for your other files
-import ActivityAdapter
+//import ActivityAdapter
 import ActivityItem
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
@@ -20,9 +20,9 @@ class MainActivity : AppCompatActivity() {
         // We call the new function to get the data for the "You" feed
         val exactDataList = createYouActivityData()
 
-        val adapter = ActivityAdapter(exactDataList)
-        recyclerView.adapter = adapter
-        recyclerView.layoutManager = LinearLayoutManager(this)
+       // val adapter = ActivityAdapter(exactDataList)
+//        recyclerView.adapter = adapter
+//        recyclerView.layoutManager = LinearLayoutManager(this)
     }
 
     // This function now creates the data for the "You" screen

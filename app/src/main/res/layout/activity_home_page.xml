@@ -21,7 +21,7 @@
             android:layout_width="24dp"
             android:layout_height="24dp"
             app:tint="@color/icon_tint"
-            android:src="@drawable/camera"
+            android:src="@drawable/camera21"
             android:contentDescription="Camera" />
 
         <ImageView

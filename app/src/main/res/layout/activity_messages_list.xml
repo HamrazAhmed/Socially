@@ -108,7 +108,7 @@
         <ImageView
             android:layout_width="28dp"
             android:layout_height="28dp"
-            android:src="@drawable/camera"
+            android:src="@drawable/camera21"
             app:tint="#9c585b"/>
 
         <TextView
