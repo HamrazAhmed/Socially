@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Socially">
         <activity
+            android:name=".story"
+            android:exported="false" />
+        <activity
             android:name=".feed"
             android:exported="false" />
         <activity
