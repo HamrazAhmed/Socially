@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/camera_preview"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@string/camera_preview"
+        android:scaleType="centerCrop"
+        android:src="@drawable/profilepic"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/settings_icon"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/top_left_icon_background"
+        android:contentDescription="@string/settings_button"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/close_icon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:contentDescription="@string/close_button"
+        android:src="@drawable/ic_arrow_back_dark"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@android:color/white" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/bottom_controls_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageView
+            android:id="@+id/shutter_button"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/shutter_button_background"
+            android:contentDescription="@string/shutter_button"
+            app:layout_constraintBottom_toTopOf="@id/mode_selector"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <ImageView
+            android:id="@+id/gallery_icon"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/gallery_icon_placeholder"
+            android:contentDescription="@string/gallery_button"
+            android:scaleType="centerCrop"
+            app:layout_constraintBottom_toBottomOf="@id/shutter_button"
+            app:layout_constraintEnd_toStartOf="@id/shutter_button"
+            app:layout_constraintHorizontal_bias="0.3"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/shutter_button" />
+
+        <ImageView
+            android:id="@+id/flash_icon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_flash"
+            android:contentDescription="@string/flash_button"
+            app:layout_constraintTop_toTopOf="@id/shutter_button"
+            app:layout_constraintBottom_toBottomOf="@id/shutter_button"
+            app:layout_constraintStart_toEndOf="@id/gallery_icon"
+            app:layout_constraintEnd_toStartOf="@id/shutter_button"
+            app:tint="@android:color/white" />
+
+        <ImageView
+            android:id="@+id/switch_camera_icon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/camera_p"
+            android:contentDescription="@string/switch_camera_button"
+            app:layout_constraintTop_toTopOf="@id/shutter_button"
+            app:layout_constraintBottom_toBottomOf="@id/shutter_button"
+            app:layout_constraintStart_toEndOf="@id/shutter_button"
+            app:layout_constraintEnd_toStartOf="@id/effects_icon"
+            app:tint="@android:color/white" />
+
+        <ImageView
+            android:id="@+id/effects_icon"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@drawable/img"
+            android:contentDescription="@string/effects_button"
+            app:layout_constraintTop_toTopOf="@id/shutter_button"
+            app:layout_constraintBottom_toBottomOf="@id/shutter_button"
+            app:layout_constraintStart_toEndOf="@id/shutter_button"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.7"
+            app:tint="@android:color/white" />
+
+        <HorizontalScrollView
+            android:id="@+id/mode_selector"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:scrollbars="none"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <TextView
+                    style="@style/CameraModeStyle"
+                    android:text="@string/mode_type" />
+
+                <TextView
+                    style="@style/CameraModeStyle"
+                    android:text="@string/mode_live" />
+
+                <TextView
+                    style="@style/CameraModeStyle.Selected"
+                    android:text="@string/mode_normal" />
+
+                <TextView
+                    style="@style/CameraModeStyle"
+                    android:text="@string/mode_boomerang" />
+
+                <TextView
+                    style="@style/CameraModeStyle"
+                    android:text="@string/mode_superzoom" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

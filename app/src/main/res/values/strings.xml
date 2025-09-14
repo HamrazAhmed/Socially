@@ -1,3 +1,16 @@
 <resources>
-    <string name="app_name">socially</string>
+    <string name="Socially">CameraApp</string>
+    <string name="camera_preview">Camera Preview</string>
+    <string name="settings_button">Settings</string>
+    <string name="close_button">Close Camera</string>
+    <string name="shutter_button">Take Photo</string>
+    <string name="gallery_button">Open Gallery</string>
+    <string name="flash_button">Toggle Flash</string>
+    <string name="switch_camera_button">Switch Camera</string>
+    <string name="effects_button">Effects</string>
+    <string name="mode_type">TYPE</string>
+    <string name="mode_live">LIVE</string>
+    <string name="mode_normal">NORMAL</string>
+    <string name="mode_boomerang">BOOMERANG</string>
+    <string name="mode_superzoom">SUPERZOOM</string>
 </resources>
